@@ -36,7 +36,7 @@ jobs:
           go-version-file: go.mod
       - uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.15
+          version: v2.16
 
   goreleaser-check:
     runs-on: ubuntu-latest
